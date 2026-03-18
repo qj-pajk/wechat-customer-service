@@ -1,0 +1,14 @@
+{
+  "envId": "your-env-id",
+  "functionRoot": "functions",
+  "functions": [
+    {
+      "name": "wechat-handler",
+      "config": {
+        "timeout": 5,
+        "memorySize": 128,
+        "runtime": "Python3.8"
+      }
+    }
+  ]
+}
